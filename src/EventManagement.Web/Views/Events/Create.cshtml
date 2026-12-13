@@ -1,0 +1,35 @@
+@model Event
+@{
+    ViewData["Title"] = "Новое событие";
+}
+<h1>Новое событие</h1>
+<form asp-action="Create" method="post">
+    <div asp-validation-summary="All"></div>
+    <p>
+        <label asp-for="Title">Название</label><br />
+        <input asp-for="Title" />
+        <span asp-validation-for="Title"></span>
+    </p>
+    <p>
+        <label asp-for="Description">Описание</label><br />
+        <textarea asp-for="Description"></textarea>
+        <span asp-validation-for="Description"></span>
+    </p>
+    <p>
+        <label asp-for="StartsAt">Дата и время</label><br />
+        <input asp-for="StartsAt" type="datetime-local" />
+        <span asp-validation-for="StartsAt"></span>
+    </p>
+    <p>
+        <label asp-for="Location">Место</label><br />
+        <input asp-for="Location" />
+        <span asp-validation-for="Location"></span>
+    </p>
+    <p>
+        <label asp-for="Capacity">Вместимость</label><br />
+        <input asp-for="Capacity" />
+        <span asp-validation-for="Capacity"></span>
+    </p>
+    <button type="submit">Сохранить</button>
+    <a asp-action="Index">Отмена</a>
+</form>
