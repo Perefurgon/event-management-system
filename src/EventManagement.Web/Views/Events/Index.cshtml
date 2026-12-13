@@ -1,0 +1,29 @@
+@model IEnumerable<Event>
+@{
+    ViewData["Title"] = "События";
+}
+<h1>События</h1>
+<p><a asp-action="Create">Добавить новое событие</a></p>
+<table border="1" cellpadding="6" cellspacing="0">
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Название</th>
+            <th>Дата</th>
+            <th>Место</th>
+            <th>Вместимость</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var ev in Model)
+        {
+            <tr>
+                <td>@ev.Id</td>
+                <td>@ev.Title</td>
+                <td>@ev.StartsAt.ToString("dd.MM.yyyy HH:mm")</td>
+                <td>@ev.Location</td>
+                <td>@ev.Capacity</td>
+            </tr>
+        }
+    </tbody>
+</table>
