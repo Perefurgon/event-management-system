@@ -1,0 +1,29 @@
+## .NET / Visual Studio
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.userprefs
+
+## Rider
+.idea/
+
+## VS Code
+.vscode/
+
+## Сборка / публикация
+[Dd]ebug/
+[Rr]elease/
+publish/
+*.dll
+*.pdb
+
+## БД (SQLite), если появится
+*.db
+*.db-shm
+*.db-wal
+
+## ОС
+.DS_Store
+Thumbs.db
