@@ -1,7 +1,7 @@
 # Event Management System (Система управления событиями)
 
-Лабораторная работа №4 (GitHub: совместная работа, Pull Requests,
-Issues, Projects). Вариант 1. Разработка в паре на C# / ASP.NET.
+Учебный проект по Лабораторной работе №4 (GitHub: совместная работа, Pull Requests,
+Issues, Projects). Вариант 1. Разработка в паре на C# / ASP.NET Core 8.
 
 ## Описание
 
