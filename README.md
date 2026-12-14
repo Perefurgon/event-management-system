@@ -16,7 +16,7 @@ Issues, Projects). Вариант 1. Разработка в паре на C# / 
 
 ## Команда
 
-- Студент 1 КОНФЛИКТ — фронтенд (EventManagement.Web)
+- Студент 1 — фронтенд (EventManagement.Web)
 - Студент 2 — бэкенд (EventManagement.Api)
 
 ## Запуск
